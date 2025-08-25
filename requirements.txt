@@ -1,0 +1,14 @@
+# Django web framework
+Django>=4.2,<5.0
+
+# MySQL database driver for Django
+mysqlclient>=2.2.0
+
+# Django Crispy Forms for Bootstrap styling in forms
+django-crispy-forms>=2.0
+
+# Bootstrap5 support in Crispy Forms
+crispy-bootstrap5>=0.7
+
+# For image uploads and manipulation
+Pillow>=10.0
